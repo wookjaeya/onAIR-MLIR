@@ -1,0 +1,5 @@
+# Kairos: results are evidence. The repository root ignores *.log and *.o globally; logs and
+# analysis records under kairos/results/ are tracked.  The analysis target itself (the cFS
+# checkout and its bitcode) lives outside the repository and is re-fetched from the pin.
+!results/**/*.log
+tools/build/
