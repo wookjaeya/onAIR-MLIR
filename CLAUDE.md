@@ -2596,13 +2596,3 @@ python3 harness/platform_check.py
 (시간 축 계약, H1/H2의 잔여 가능성 — `EVIDENCE_v0.5_E9.md` §3의 "대형 구간 유리한 신호" 등)를
 비로소 시험할 수 있다. 이는 새 우선순위이므로 착수 전 `EXPERIMENT_LOG.md`에 왜 우선순위가
 바뀌었는지 한 줄 남길 것.
-
-## 별도 연구 공간 — `kairos/` (2026-12-02 연구 책임자 결정)
-
-`kairos/`는 이 저장소 안의 **분리된 연구**다 — *cFS 애플리케이션 간 자원 의존성의 컴파일러 기반 의미 분석*
-(Clang/LLVM IR로 cFE/OSAL 자원 동작을 추출하고 식별자·상태·전제조건으로 실행 의존성을 추론). 위의
-메모리 admission 연구와 주장·레지스트리·도구·산출물을 **섞지 않는다**: 그 연구의 실험 ID는 `K<n>`이고
-정본은 `kairos/README.md` → `kairos/EXPERIMENT_LOG.md` → `kairos/docs/plans/` → `kairos/docs/EVIDENCE_K*.md`
-순서다. 이 파일의 버전 서술·가드레일·`harness/contract_negative_tests.py`는 `kairos/`에 적용되지 않으며,
-`kairos/`의 작업은 루트의 `CHANGELOG.md`·`EXPERIMENT_LOG.md`에 등록하지 않는다. 작업 규율(사전 고정 기준,
-실험 1건 = 커밋 1건, 정정은 덧붙임, 양방향 결함 정의)은 같다.
